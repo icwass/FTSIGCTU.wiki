@@ -8,11 +8,11 @@ The conduit editing tools are disabled by default, but they can be enabled in th
 
 <!--- refer to Track Editing Tool for formatting example --->
 
-## Create
+## [Create]
 
-## Swap
+## [Swap]
 
-## Destroy
+## [Destroy]
 
 
 
