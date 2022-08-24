@@ -10,8 +10,8 @@ You can merge two track parts into one if the (+) end of one track is adjacent t
 
 To merge two track parts:
 1. Hover the cursor over one of the ends, then hold `G`. The hex will be highlighted with a pulsing orange graphic.
-2. Move the cursor towards the other hex. A second orange highlight will appear (shown above-left).
-3. Release the `G` key to merge the track (shown above-right).
+2. Move the cursor towards the other hex. A second orange highlight will appear (the first graphic above).
+3. Release the `G` key to merge the track (the second graphic above).
 
 ## Split
 ![track-before-split](https://user-images.githubusercontent.com/64374645/186297622-9c9ed82d-20c4-4536-9e3f-57c1df3cd318.PNG)
@@ -21,8 +21,8 @@ You can split one track into two wherever the track has two sequential hexes tha
 
 To split a track part:
 1. Hover the cursor over one of the hexes, then hold `G` while also holding `SHIFT`. The hex will be highlighted with a pulsing orange graphic.
-2. Move the cursor towards the other hex. A second orange highlight will appear (shown above-left).
-3. Release the `G` key to split the track (shown above-right).
+2. Move the cursor towards the other hex. A second orange highlight will appear (the first graphic above).
+3. Release the `G` key to split the track (the second graphic above).
 
 ## Reverse
 ![track-before-reverse](https://user-images.githubusercontent.com/64374645/186300749-20bc30c8-31c4-4064-a89b-dfd7e3770638.PNG)
@@ -31,12 +31,12 @@ To split a track part:
 You can reverse the orientation of any track part, swapping the (+) and (-) ends.
 
 To reverse a track part:
-1. Hover the cursor over one of the ends, then hold `G`. The hex will be highlighted with a pulsing orange graphic (shown above-left).
-2. Release the `G` key to reverse the track (shown above-right).
+1. Hover the cursor over one of the ends, then hold `G`. The hex will be highlighted with a pulsing orange graphic (the second graphic above).
+2. Release the `G` key to reverse the track (the second graphic above).
 
 #### Mod Setting: Reversing Arms
 
-The graphic above-right also shows that, when reversing a track, all arms on that track will have their 'Advance' and 'Retreat' instructions inverted.
+The second graphic above also shows that, when reversing a track, all arms on that track will have their 'Advance' and 'Retreat' instructions inverted.
 
 This feature is enabled by default, but it can be disabled in the mod settings.
 
@@ -48,8 +48,8 @@ This feature is enabled by default, but it can be disabled in the mod settings.
 You can create disjointed track (also called 'quantum track') by deleting any hex in the track part.
 
 To disjoin a track part:
-1. Hover the cursor over one of the ends, then hold `G` while also holding `SHIFT`. The hex will be highlighted with a pulsing orange graphic (shown above-left).
-2. Release the `G` key to delete the highlighted track hex (shown above-right).
+1. Hover the cursor over one of the ends, then hold `G` while also holding `SHIFT`. The hex will be highlighted with a pulsing orange graphic (the first graphic above).
+2. Release the `G` key to delete the highlighted track hex (the second graphic above).
 
 #### Mod Setting: Allowing Disjointed Tracks
 
