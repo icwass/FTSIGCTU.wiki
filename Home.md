@@ -3,6 +3,7 @@
 
 A mod for Opus Magnum that adds Quality-of-Life features.
 
+For a comprehensive list of features, visit the pages in the sidebar.
 
 
 <!---OLD WIKI CONTENTS--->
