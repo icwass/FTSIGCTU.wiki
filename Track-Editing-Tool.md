@@ -1,4 +1,4 @@
-By pointing with the cursor and using the `Shift` and `G` keyboard keys, you can easily merge, split, reverse or even disjoin track, and these changes are included in the solution editor's undo/redo history.
+By pointing with the cursor and using the `SHIFT` and `G` keyboard keys, you can easily merge, split, reverse or even disjoin track, and these changes are included in the solution editor's undo/redo history.
 
 The graphics used to highlight hexes are affected by the "Use thicker lines when highlighting hexes" mod setting.
 
