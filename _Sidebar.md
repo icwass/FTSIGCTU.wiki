@@ -15,7 +15,7 @@ Features listed in **[brackets]** allow you to make (or simulate) solutions that
 
 **Instruction Editing Features**
 
-* [**No-op Instrs.**](No-op-Instructions): [[Period Override]](No-op-Instructions#period-override-instructions)/[[Idle]](No-op-Instructions#idle-instructions)/[[Marker]](No-op-Instructions#marker-instructions)
+* [**No-op**](No-op-Instructions): [[Period Override]](No-op-Instructions#period-override-instructions)/[[Idle]](No-op-Instructions#idle-instructions)/[[Marker]](No-op-Instructions#marker-instructions)
 
 ---
 
