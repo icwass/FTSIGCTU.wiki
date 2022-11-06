@@ -38,7 +38,7 @@ To reverse a track part:
 
 The second graphic above also shows that, when reversing a track, all arms on that track will have their 'Advance' and 'Retreat' instructions inverted.
 
-This feature is enabled by default, but it can be disabled in the mod settings.
+This feature is **enabled** by default, but it can be disabled in the mod settings.
 
 ## [Disjoin]
 
@@ -55,6 +55,6 @@ To disjoin a track part:
 
 In the vanilla game, disjointed track can only be created with an external solution editor.
 
-Making disjointed track is disabled by default, but it can be enabled in the mod settings.
+Making disjointed track is **disabled** by default, but it can be enabled in the mod settings.
 
 
