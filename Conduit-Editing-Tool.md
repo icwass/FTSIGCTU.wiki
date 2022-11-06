@@ -4,9 +4,7 @@ By using the `CTRL + G` keyboard combination on certain part selections, you can
 
 In the vanilla game, conduits cannot be created, destroyed, or moved into other cabinet chambers unless an external solution editor is used.
 
-The conduit editing tools are disabled by default, but they can be enabled in the mod settings.
-
-<!--- refer to Track Editing Tool for formatting example --->
+The conduit editing tools are **disabled** by default, but they can be enabled in the mod settings.
 
 ## [Create]
 
