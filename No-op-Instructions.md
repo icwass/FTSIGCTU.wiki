@@ -20,13 +20,13 @@ These types are now named, place-able, and have graphical differences.
 
 ### [Idle instructions]
 
-![hotkey-idle](https://user-images.githubusercontent.com/64374645/200149129-9190fd6e-ef59-4d78-a545-8c4218cd43b5.PNG)
+![hotkey-idle](https://user-images.githubusercontent.com/64374645/200149646-51b9bb91-2c2e-4979-bc0c-33e28c04aafe.PNG)
 
 Blank instructions of the first type appear in the vanilla game if there are empty spots in the compiled instruction tape. These instructions are renamed Idle instructions, and they keep the blank `idle.png` graphic from vanilla. They can be placed using the `B` hotkey (or the equivalent key, if using a keyboard mapping other than `QWERTY`).
 
 ### [Marker instructions]
 
-![hotkey-marker](https://user-images.githubusercontent.com/64374645/200149130-f87fd12a-c2cb-4853-b02e-28a1bbecb1e0.PNG)
+![hotkey-marker](https://user-images.githubusercontent.com/64374645/200149649-d896a302-3598-42cd-97b7-a5fe2079b95e.PNG)
 
 Blank instructions of the second type do not appear in the vanilla game at all, although they exist in the code. These instructions are renamed Marker instructions, and they now use a blue asterisk for their graphic. They can be placed using the `N` hotkey (or the equivalent key, if using a keyboard mapping other than `QWERTY`).
 
