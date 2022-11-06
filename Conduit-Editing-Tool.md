@@ -1,5 +1,3 @@
-<Feature not yet implement>
-
 By using the `CTRL + G` keyboard combination on certain part selections, you can easily create, swap, and destroy conduit parts, and these changes are included in the solution editor's undo/redo history.
 
 #### Mod Setting: Allowing Modified Conduits
