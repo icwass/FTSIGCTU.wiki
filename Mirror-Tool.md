@@ -4,7 +4,7 @@
 While dragging a selections of parts that can be mirrored, use the keyboard keys `Q` and `E` to mirror the selection vertically (see the graphics above) and horizontally.
 The axis of symmetry is the horizontal (or vertical) line of hexes that go through the hex dragged by the cursor.
 
-All arms in the selection will have their 'Rotate' and 'Pivot' instructions reversed, although this isn't visible until the parts are placed back down.
+All arms in the selection will have their 'Rotate' and 'Pivot' instructions reversed, although this change isn't visible until the parts are placed back down.
 
 #### Note about Van Berlo Wheel, Glyph of Dispersion, and Glyph of Triplex Bonding
 
