@@ -22,13 +22,13 @@ These types are now named, place-able, and have graphical differences.
 
 ![hotkey-idle](https://user-images.githubusercontent.com/64374645/200149646-51b9bb91-2c2e-4979-bc0c-33e28c04aafe.PNG)
 
-Blank instructions of the first type appear in the vanilla game if there are empty spots in the compiled instruction tape. These instructions are renamed Idle instructions, and they keep the blank `idle.png` graphic from vanilla. They can be placed using the `B` hotkey (or the equivalent key, if using a keyboard mapping other than `QWERTY`).
+Blank instructions of the first type appear in the vanilla game as empty spots in the compiled instruction tape outside of Repeat blocks. These instructions are renamed Idle instructions, and they keep the blank `idle.png` graphic from vanilla. They can be placed using the `B` hotkey (or the equivalent key, if using a keyboard mapping other than `QWERTY`).
 
 ### [Marker instructions]
 
 ![hotkey-marker](https://user-images.githubusercontent.com/64374645/200149649-d896a302-3598-42cd-97b7-a5fe2079b95e.PNG)
 
-Blank instructions of the second type do not appear in the vanilla game at all, although they exist in the code. These instructions are renamed Marker instructions, and they now use a blue asterisk for their graphic. They can be placed using the `N` hotkey (or the equivalent key, if using a keyboard mapping other than `QWERTY`).
+Blank instructions of the second type appear in the vanilla game as empty spots in the compiled instruction tape within Repeat blocks. FTSIGCTU takes care of this internally, so blank instructions of the second type now function as a variant of the first type. The instructions are renamed Marker instructions and now use a blue asterisk for their graphic. They can be placed using the `N` hotkey (or the equivalent key, if using a keyboard mapping other than `QWERTY`).
 
 #### Mod Setting: Showing Idle and Marker instruction sources in the instruction tape.
 
