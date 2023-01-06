@@ -4,7 +4,7 @@ The graphics used to highlight hexes are affected by the "Use thicker lines when
 
 ## Height
 
-The "Height" is the smallest number of hex rows that the solution can fit inside.
+The "Height" is the smallest number of adjacent hex rows that the solution can fit inside.
 For example, the solution below currently has a height of 5.
 
 ![height-1](https://user-images.githubusercontent.com/64374645/210961836-121d7f22-2a6e-42cd-83ef-a415cad9da36.PNG)
@@ -18,7 +18,7 @@ For example, the same solution covered more area during runtime (above), and now
 
 ## Width
 
-The "Width" is the smallest number of hex columns that the solution can fit inside.
+The "Width" is the smallest number of adjacent hex columns that the solution can fit inside.
 For example, the solution below currently has a width of 3.
 
 ![width-1](https://user-images.githubusercontent.com/64374645/210961891-9eade8c5-75ce-47ad-938f-34bd3ba96116.PNG)
