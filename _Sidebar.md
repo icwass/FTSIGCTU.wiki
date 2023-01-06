@@ -19,6 +19,7 @@ Features listed in **[brackets]** allow you to make (or simulate) solutions that
 
 ---
 
-**Simulation Display**
+**Simulation Display Features**
 
-* [AreaHex Color-Coding](AreaHex-Color-Coding)
+* [Height/Width Borders](Height-and-Width-Borders)
+* [~AreaHex Color-Coding~ (coming eventually)](AreaHex-Color-Coding)
